@@ -1,7 +1,7 @@
 
 :boom: Unity app uses `firestore` database. :boom:
 
-## App Guildes
+## App Guides
 
 #### 1. [Flutter Environment Setup](https://docs.flutter.dev/get-started/install)
 > **Note**: Flutter sdk vesion `'>=3.2.0 <4.0.0'` is recommended to run project.
